@@ -1,0 +1,22 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug lab3 (gdb)",
+            "type": "cppdbg",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "MIMode": "gdb",
+            "preLaunchTask": "build",
+            "console": "integratedTerminal",
+            "linux": {
+                "program": "${workspaceFolder}/build/lab3",
+                "miDebuggerPath": "/usr/bin/gdb"
+            },
+            "windows": {
+                "program": "${workspaceFolder}/build/lab3.exe",
+                "miDebuggerPath": "C:/msys64/ucrt64/bin/gdb.exe"
+            }
+        }
+    ]
+}
